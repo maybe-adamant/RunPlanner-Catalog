@@ -1,6 +1,8 @@
 {
-  "schemaVersion": 90,
-  "projectId": "run-plan-ad913f33-9977-47de-ab17-03cef79929a6",
+  "schemaVersion": 105,
+  "schemaRevision": 1,
+  "projectId": "run-plan-75b4cb4b-81ed-49b8-be75-b401e02dddbe",
+  "name": "Sub 6m Fresh File",
   "catalogVersion": "0.55.0-anvil-of-fates",
   "route": {
     "routeKey": "FreshFile",
@@ -40,7 +42,20 @@
         "LimitGraspShrineUpgrade": 0,
         "EnemyEliteShrineUpgrade": 0
       },
-      "startingKeepsakeKey": null
+      "startingKeepsakeKey": null,
+      "familiarKey": null,
+      "runModifiers": {
+        "enemyGoldDropChance": 100,
+        "encounterGoldRange": 100
+      }
+    },
+    "draft": {
+      "godKeys": [],
+      "storyNpcByBiome": {},
+      "fieldNpcsByBiome": {},
+      "basketByGiver": {},
+      "rackKeepsakeByBiome": {},
+      "seed": 1
     },
     "biomes": [
       {
@@ -60,7 +75,8 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": []
@@ -118,14 +134,20 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
-                }
+                },
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "ApolloUpgrade"
+                    ]
                   }
                 ]
               },
@@ -160,6 +182,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -186,7 +211,11 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "MetaCardPointsCommonDrop"
+                    ]
                   }
                 ]
               },
@@ -246,6 +275,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -272,11 +304,19 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "PoseidonUpgrade"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": true
+              }
             },
             {
               "occurrenceId": "a1fe5cc4-9e82-44da-b9b0-e8d635aa83f2",
@@ -306,6 +346,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -367,6 +410,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -393,7 +439,12 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "ApolloUpgrade"
+                    ]
                   }
                 ]
               },
@@ -406,11 +457,17 @@
                 "kind": "counted",
                 "reward": {
                   "offer": {
-                    "rewardType": "RoomMoneyDrop"
+                    "rewardType": "Boon",
+                    "payload": {
+                      "kind": "BoonSource",
+                      "source": "DemeterUpgrade"
+                    }
                   },
-                  "traitOffersByAcquisitionRole": {},
+                  "traitOffersByAcquisitionRole": {
+                    "source": null
+                  },
                   "dispositionByAcquisitionRole": {
-                    "self": {
+                    "source": {
                       "kind": "normal"
                     }
                   }
@@ -427,6 +484,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -481,14 +541,20 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "HestiaUpgrade"
+                    ]
                   }
                 ]
               },
@@ -529,6 +595,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -565,6 +634,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -600,7 +672,11 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "MetaCurrencyDrop"
+                    ]
                   }
                 ]
               },
@@ -676,13 +752,18 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Minor"
+                    "offerKey": "Minor",
+                    "content": [
+                      "StoreRewardRandomStack",
+                      "StoreRewardRandomStack"
+                    ]
                   }
                 ]
               },
@@ -719,6 +800,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -780,6 +864,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -806,7 +893,12 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "PoseidonUpgrade"
+                    ]
                   }
                 ]
               },
@@ -840,6 +932,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -876,6 +971,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -902,7 +1000,11 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "RoomMoneyDrop"
+                    ]
                   }
                 ]
               },
@@ -936,6 +1038,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -972,6 +1077,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -998,11 +1106,18 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "MaxHealthDrop"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": true
+              }
             },
             {
               "occurrenceId": "afc5266d-2e13-4caa-99f4-59b1df32065d",
@@ -1039,6 +1154,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -1126,10 +1244,6 @@
                           }
                         }
                       }
-                    },
-                    "infernalContractReward": {
-                      "optionKey": null,
-                      "reward": null
                     }
                   }
                 }
@@ -1139,19 +1253,33 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Boon"
+                    "offerKey": "Boon",
+                    "content": [
+                      "RandomLoot",
+                      "RandomLoot",
+                      "HestiaUpgrade"
+                    ]
                   },
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Minor"
+                    "offerKey": "Minor",
+                    "content": [
+                      "StoreRewardRandomStack",
+                      "StoreRewardRandomStack"
+                    ]
                   }
                 ]
+              },
+              "infernalContractPedestal": {
+                "optionKey": null,
+                "reward": null
               },
               "acquisitionSites": {
                 "roomExit": {}
@@ -1180,10 +1308,15 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": []
+              },
+              "infernalContractPedestal": {
+                "optionKey": null,
+                "reward": null
               },
               "additionalExits": []
             },
@@ -1199,6 +1332,7 @@
                   "Encounter": false
                 },
                 "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {},
                 "customizationByPhase": {
                   "Encounter": {
                     "interlude": {
@@ -1228,7 +1362,8 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
@@ -1251,7 +1386,7 @@
                 "kind": "batch",
                 "rewardStore": {
                   "kind": "authoredBaseStore",
-                  "baseRewardStoreKey": "RunProgress"
+                  "baseRewardStoreKey": "MetaProgress"
                 },
                 "batchState": null,
                 "targets": [
@@ -1357,7 +1492,7 @@
                 "kind": "batch",
                 "rewardStore": {
                   "kind": "authoredBaseStore",
-                  "baseRewardStoreKey": "RunProgress"
+                  "baseRewardStoreKey": "MetaProgress"
                 },
                 "batchState": null,
                 "targets": [
@@ -1573,7 +1708,8 @@
               "encounters": {
                 "encounterKeyByPhase": {},
                 "figLeafSkipByPhase": {},
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": []
@@ -1608,6 +1744,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -1615,11 +1754,18 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "MetaCurrencyDrop"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": false
+              }
             },
             {
               "occurrenceId": "7e97a0f9-71a6-4eb0-b25a-12fb75261bc1",
@@ -1650,6 +1796,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -1677,7 +1826,11 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "MaxManaDrop"
+                    ]
                   }
                 ]
               },
@@ -1703,7 +1856,7 @@
                       "options": [
                         {
                           "traitKey": "AphroditeManaBoon",
-                          "rarity": "Common"
+                          "rarity": "Epic"
                         },
                         {
                           "traitKey": "HighHealthOffenseBoon",
@@ -1737,6 +1890,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -1768,11 +1924,19 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "AphroditeUpgrade"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": false
+              }
             },
             {
               "occurrenceId": "9b67e97f-4631-4fac-b8f3-b936d377b2e3",
@@ -1863,20 +2027,29 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Boon"
+                    "offerKey": "Boon",
+                    "content": [
+                      "RandomLoot",
+                      "RandomLoot",
+                      "HestiaUpgrade"
+                    ]
                   }
                 ]
               },
               "acquisitionSites": {
                 "roomExit": {}
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": true
+              }
             },
             {
               "occurrenceId": "58b66d48-dec4-4f51-b034-de959d939d90",
@@ -1906,6 +2079,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -1941,6 +2117,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -1976,14 +2155,20 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "ApolloUpgrade"
+                    ]
                   }
                 ]
               },
@@ -2036,14 +2221,20 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "AphroditeUpgrade"
+                    ]
                   }
                 ]
               },
@@ -2103,6 +2294,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -2125,11 +2319,20 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "HestiaUpgrade"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": false,
+                "entryStartPointId": 560841
+              }
             },
             {
               "occurrenceId": "f5c43e79-af9a-4d13-848f-5ffb57d97aa1",
@@ -2159,6 +2362,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -2173,7 +2379,7 @@
                 "kind": "counted",
                 "reward": {
                   "offer": {
-                    "rewardType": "RoomMoneyDrop"
+                    "rewardType": "MetaCardPointsCommonDrop"
                   },
                   "traitOffersByAcquisitionRole": {},
                   "dispositionByAcquisitionRole": {
@@ -2194,6 +2400,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 },
                 "customizationByPhase": {
                   "Encounter": {
@@ -2217,11 +2426,18 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "MetaCardPointsCommonDrop"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": false
+              }
             },
             {
               "occurrenceId": "b0f11364-8f83-4ae8-97fc-c6585c3d60a1",
@@ -2230,7 +2446,7 @@
                 "kind": "counted",
                 "reward": {
                   "offer": {
-                    "rewardType": "MaxManaDrop"
+                    "rewardType": "MetaCurrencyDrop"
                   },
                   "traitOffersByAcquisitionRole": {},
                   "dispositionByAcquisitionRole": {
@@ -2251,6 +2467,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -2298,6 +2517,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -2320,7 +2542,11 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "StackUpgrade"
+                    ]
                   }
                 ]
               },
@@ -2354,6 +2580,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -2415,6 +2644,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -2442,11 +2674,19 @@
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "AphroditeUpgrade"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": false
+              }
             },
             {
               "occurrenceId": "2c3d710d-ba54-4e67-95bc-efb0d907c9d8",
@@ -2528,10 +2768,6 @@
                           }
                         }
                       }
-                    },
-                    "infernalContractReward": {
-                      "optionKey": null,
-                      "reward": null
                     }
                   }
                 }
@@ -2541,19 +2777,25 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Boon"
-                  },
-                  {
-                    "kind": "interactShopOffer",
-                    "offerKey": "Minor"
+                    "offerKey": "Boon",
+                    "content": [
+                      "RandomLoot",
+                      "RandomLoot",
+                      "HestiaUpgrade"
+                    ]
                   }
                 ]
+              },
+              "infernalContractPedestal": {
+                "optionKey": null,
+                "reward": null
               },
               "acquisitionSites": {
                 "roomExit": {}
@@ -2582,10 +2824,15 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": []
+              },
+              "infernalContractPedestal": {
+                "optionKey": null,
+                "reward": null
               },
               "additionalExits": []
             },
@@ -2601,6 +2848,7 @@
                   "Encounter": false
                 },
                 "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {},
                 "customizationByPhase": {
                   "Encounter": {
                     "featuredPerformer": {
@@ -2630,7 +2878,8 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
@@ -2797,7 +3046,7 @@
                 "kind": "batch",
                 "rewardStore": {
                   "kind": "authoredBaseStore",
-                  "baseRewardStoreKey": "RunProgress"
+                  "baseRewardStoreKey": "MetaProgress"
                 },
                 "batchState": null,
                 "targets": [
@@ -2907,12 +3156,16 @@
               "encounters": {
                 "encounterKeyByPhase": {},
                 "figLeafSkipByPhase": {},
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": []
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "entryStartPointId": 723141
+              }
             },
             {
               "occurrenceId": "82785fd9-0a9c-4b94-9bcf-9b4b78d91006",
@@ -2958,36 +3211,11 @@
                   },
                   "cage2": {
                     "offer": {
-                      "rewardType": "Boon",
-                      "payload": {
-                        "kind": "BoonSource",
-                        "source": "HestiaUpgrade"
-                      }
+                      "rewardType": "RoomMoneyDrop"
                     },
-                    "traitOffersByAcquisitionRole": {
-                      "source": {
-                        "kind": "traits",
-                        "giverKey": "Hestia",
-                        "options": [
-                          {
-                            "traitKey": "AloneDamageBoon",
-                            "rarity": "Epic"
-                          },
-                          {
-                            "traitKey": "CastProjectileBoon",
-                            "rarity": "Common"
-                          },
-                          {
-                            "traitKey": "FireballManaSpecialBoon",
-                            "rarity": "Common"
-                          }
-                        ],
-                        "selectedOptionKey": "option1",
-                        "rarificationActions": []
-                      }
-                    },
+                    "traitOffersByAcquisitionRole": {},
                     "dispositionByAcquisitionRole": {
-                      "source": {
+                      "self": {
                         "kind": "normal"
                       }
                     }
@@ -3020,7 +3248,6 @@
                   }
                 },
                 "spatial": {
-                  "entryStartPointId": 760461,
                   "cagePointIdBySlot": {
                     "cage1": 621502,
                     "cage2": 715356,
@@ -3059,6 +3286,11 @@
                   "Cage03": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Cage01": "win",
+                  "Cage02": "win",
+                  "Cage03": "win"
                 },
                 "customizationByPhase": {
                   "Passive": {
@@ -3122,12 +3354,18 @@
                   {
                     "kind": "interactLocalReward",
                     "groupKey": "optionalRewards",
-                    "slotKey": "optional1"
+                    "slotKey": "optional1",
+                    "content": [
+                      "RoomMoneyTinyDrop"
+                    ]
                   },
                   {
                     "kind": "interactLocalReward",
                     "groupKey": "optionalRewards",
-                    "slotKey": "optional2"
+                    "slotKey": "optional2",
+                    "content": [
+                      "MaxManaDropSmall"
+                    ]
                   },
                   {
                     "kind": "completeFieldsCage",
@@ -3136,7 +3374,12 @@
                   {
                     "kind": "interactLocalReward",
                     "groupKey": "cages",
-                    "slotKey": "cage1"
+                    "slotKey": "cage1",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "ApolloUpgrade"
+                    ]
                   },
                   {
                     "kind": "completeFieldsCage",
@@ -3145,11 +3388,19 @@
                   {
                     "kind": "interactLocalReward",
                     "groupKey": "cages",
-                    "slotKey": "cage2"
+                    "slotKey": "cage2",
+                    "content": [
+                      "native",
+                      "RoomMoneyDrop"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": true,
+                "entryStartPointId": 760461
+              }
             },
             {
               "occurrenceId": "c9c129fa-860c-42c9-b1f9-51a32a150e80",
@@ -3179,14 +3430,20 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "AphroditeUpgrade"
+                    ]
                   }
                 ]
               },
@@ -3239,14 +3496,20 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "source"
+                    "acquisitionRole": "source",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "ApolloUpgrade"
+                    ]
                   }
                 ]
               },
@@ -3323,7 +3586,7 @@
                         "levelResolutionsByAcquisitionRole": {
                           "self": {
                             "kind": "random",
-                            "targetTraitKey": "PerfectDamageBonusBoon"
+                            "targetTraitKey": "BurnStackBoon"
                           }
                         },
                         "dispositionByAcquisitionRole": {
@@ -3341,13 +3604,18 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Minor"
+                    "offerKey": "Minor",
+                    "content": [
+                      "StoreRewardRandomStack",
+                      "StoreRewardRandomStack"
+                    ]
                   }
                 ]
               },
@@ -3364,11 +3632,36 @@
                 "cages": {
                   "cage1": {
                     "offer": {
-                      "rewardType": "RoomMoneyDrop"
+                      "rewardType": "Boon",
+                      "payload": {
+                        "kind": "BoonSource",
+                        "source": "HestiaUpgrade"
+                      }
                     },
-                    "traitOffersByAcquisitionRole": {},
+                    "traitOffersByAcquisitionRole": {
+                      "source": {
+                        "kind": "traits",
+                        "giverKey": "Hestia",
+                        "options": [
+                          {
+                            "traitKey": "AloneDamageBoon",
+                            "rarity": "Epic"
+                          },
+                          {
+                            "traitKey": "BurnArmorBoon",
+                            "rarity": "Common"
+                          },
+                          {
+                            "traitKey": "FireballManaSpecialBoon",
+                            "rarity": "Rare"
+                          }
+                        ],
+                        "selectedOptionKey": "option1",
+                        "rarificationActions": []
+                      }
+                    },
                     "dispositionByAcquisitionRole": {
-                      "self": {
+                      "source": {
                         "kind": "normal"
                       }
                     }
@@ -3439,7 +3732,6 @@
                   "optional4": null
                 },
                 "spatial": {
-                  "entryStartPointId": 755841,
                   "cagePointIdBySlot": {
                     "cage1": 624455,
                     "cage2": 624473,
@@ -3480,6 +3772,11 @@
                   "Cage03": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Cage01": "win",
+                  "Cage02": "win",
+                  "Cage03": "win"
                 },
                 "customizationByPhase": {
                   "Passive": {
@@ -3545,7 +3842,12 @@
                   {
                     "kind": "interactLocalReward",
                     "groupKey": "cages",
-                    "slotKey": "cage1"
+                    "slotKey": "cage1",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "HestiaUpgrade"
+                    ]
                   },
                   {
                     "kind": "completeFieldsCage",
@@ -3554,11 +3856,20 @@
                   {
                     "kind": "interactLocalReward",
                     "groupKey": "cages",
-                    "slotKey": "cage2"
+                    "slotKey": "cage2",
+                    "content": [
+                      "native",
+                      "Boon",
+                      "ApolloUpgrade"
+                    ]
                   }
                 ]
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "flipped": true,
+                "entryStartPointId": 755841
+              }
             },
             {
               "occurrenceId": "7f182b11-8bb4-4ff4-8ce8-c0563ebf91ba",
@@ -3598,7 +3909,6 @@
                   "optional4": null
                 },
                 "spatial": {
-                  "entryStartPointId": null,
                   "cagePointIdBySlot": {
                     "cage1": null,
                     "cage2": null,
@@ -3639,6 +3949,11 @@
                   "Cage03": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Cage01": "win",
+                  "Cage02": "win",
+                  "Cage03": "win"
                 }
               },
               "roomActions": {
@@ -3726,10 +4041,6 @@
                           }
                         }
                       }
-                    },
-                    "infernalContractReward": {
-                      "optionKey": null,
-                      "reward": null
                     }
                   }
                 }
@@ -3739,19 +4050,33 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Boon"
+                    "offerKey": "Boon",
+                    "content": [
+                      "RandomLoot",
+                      "RandomLoot",
+                      "PoseidonUpgrade"
+                    ]
                   },
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Minor"
+                    "offerKey": "Minor",
+                    "content": [
+                      "StoreRewardRandomStack",
+                      "StoreRewardRandomStack"
+                    ]
                   }
                 ]
+              },
+              "infernalContractPedestal": {
+                "optionKey": null,
+                "reward": null
               },
               "acquisitionSites": {
                 "roomExit": {}
@@ -3780,16 +4105,25 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactIncomingReward",
                     "producerPoint": "roomRewardPickup",
-                    "acquisitionRole": "self"
+                    "acquisitionRole": "self",
+                    "content": [
+                      "native",
+                      "MaxManaDrop"
+                    ]
                   }
                 ]
+              },
+              "infernalContractPedestal": {
+                "optionKey": null,
+                "reward": null
               },
               "additionalExits": []
             },
@@ -3805,6 +4139,7 @@
                   "Encounter": false
                 },
                 "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {},
                 "customizationByPhase": {
                   "Encounter": {
                     "burrow": {
@@ -3834,7 +4169,8 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
@@ -4015,7 +4351,8 @@
               "encounters": {
                 "encounterKeyByPhase": {},
                 "figLeafSkipByPhase": {},
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": []
@@ -4040,6 +4377,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 }
               },
               "roomActions": {
@@ -4066,6 +4406,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -4090,7 +4433,10 @@
               "roomActions": {
                 "order": []
               },
-              "additionalExits": []
+              "additionalExits": [],
+              "layout": {
+                "entryStartPointId": 50065
+              }
             },
             {
               "occurrenceId": "f0a07eb1-39d5-4fb2-9794-ba6f2d877d46",
@@ -4110,6 +4456,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 },
                 "customizationByPhase": {
                   "Encounter": {
@@ -4156,6 +4505,9 @@
                     "athenaTriggerConditionMet": false
                   }
                 },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
+                },
                 "customizationByPhase": {
                   "Encounter": {
                     "generatedComposition": {
@@ -4200,6 +4552,9 @@
                   "Encounter": {
                     "athenaTriggerConditionMet": false
                   }
+                },
+                "nemesisBetOutcomeByPhase": {
+                  "Encounter": "win"
                 },
                 "customizationByPhase": {
                   "Encounter": {
@@ -4316,10 +4671,6 @@
                     "MetaProgress": {
                       "optionKey": null,
                       "reward": null
-                    },
-                    "infernalContractReward": {
-                      "optionKey": null,
-                      "reward": null
                     }
                   }
                 }
@@ -4329,23 +4680,40 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": [
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "Survival"
+                    "offerKey": "Survival",
+                    "content": [
+                      "HealBigDrop",
+                      "HealBigDrop"
+                    ]
                   },
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "MixedProgress"
+                    "offerKey": "MixedProgress",
+                    "content": [
+                      "StackUpgrade",
+                      "StackUpgrade"
+                    ]
                   },
                   {
                     "kind": "interactShopOffer",
-                    "offerKey": "BoostedBoon"
+                    "offerKey": "BoostedBoon",
+                    "content": [
+                      "StackUpgradeBig",
+                      "StackUpgradeBig"
+                    ]
                   }
                 ]
+              },
+              "infernalContractPedestal": {
+                "optionKey": null,
+                "reward": null
               },
               "acquisitionSites": {
                 "roomExit": {}
@@ -4364,6 +4732,7 @@
                   "Encounter": false
                 },
                 "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {},
                 "customizationByPhase": {
                   "Encounter": {
                     "lateSummon": {
@@ -4410,7 +4779,8 @@
                 "figLeafSkipByPhase": {
                   "Encounter": false
                 },
-                "gorgonResultByPhase": {}
+                "gorgonResultByPhase": {},
+                "nemesisBetOutcomeByPhase": {}
               },
               "roomActions": {
                 "order": []
