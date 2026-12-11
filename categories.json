@@ -1,6 +1,7 @@
 {
   "categories": [
     { "id": "perfectrun", "label": "Perfect Run" },
-    { "id": "replicas", "label": "Replicas" }
+    { "id": "replicas", "label": "Replicas" },
+    { "id": "bracket2026-q4", "label": "Bracket 2026 Q4" }
   ]
 }
